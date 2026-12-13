@@ -10,6 +10,8 @@ const experiences = [
     location: "Rome, Italy",
     type: "Professional Experience",
     points: [
+      "Create CRUD operations with PHP and Laravel with PostgreSQL",
+      "Handling User Authentication with Tokens",
       "Manage SQL Server databases and develop backend services using .NET 8 Web API to handle office and user data.",
       "Develop controllers and models for entities such as users, events, user roles and office features for a globally operating organization.",
       "Collaborate with HR teams across different countries to develop and maintain application features using Vue.js and Tailwind CSS.",

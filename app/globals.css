@@ -1,26 +1,72 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Dark theme */
+:root,
+:root.dark {
+  color-scheme: dark;
+  --background: #0f0715;
+  --section-background: #140b1d;
+  --foreground: #ffffff;
+  --muted: #9ca3af;
+  --nav-background: rgba(15, 7, 21, 0.9);
+  --border-color: rgba(255, 255, 255, 0.1);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Light theme */
+:root.light {
+  color-scheme: light;
+  --background: #f8f7fc;
+  --section-background: #ffffff;
+  --foreground: #171321;
+  --muted: #666273;
+  --nav-background: rgba(248, 247, 252, 0.92);
+  --border-color: rgba(23, 19, 33, 0.12);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  /* margin: 0; */
+  /* padding: 0; */
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  min-height: 100%;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+  font-family: var(--font-body), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), sans-serif;
+}
+
+.container-custom {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #8750f7, #c499ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+::selection {
+  background: #8750f7;
+  color: white;
 }
